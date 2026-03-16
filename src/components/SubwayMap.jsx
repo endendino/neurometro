@@ -49,7 +49,9 @@ export default function SubwayMap({
   const nerveById = {};
   nerves.forEach(n => { nerveById[n.id] = n; });
 
-  const activeNerve = isNerveSelected ? state.selectedNerve : hoveredNerve;
+  const activeNerve = isNerveSelected ? state.selectedNerve
+    : state.feedbackType ? correctNerve
+    : hoveredNerve;
   const activeNerveData = activeNerve ? nerveById[activeNerve] : null;
   const highlightedRoots = activeNerveData ? parseRoots(activeNerveData.roots, allRoots) : [];
 
