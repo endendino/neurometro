@@ -182,7 +182,13 @@ export default function NeuroMetro() {
   return (
     <div style={{ background: COLOR_BG, color: COLOR_TEXT, height: isMobile ? 'auto' : '100vh', minHeight: '100%', overflow: isMobile ? 'visible' : 'hidden', fontFamily: FONT_MAIN }}>
       <style>{ANIMATIONS_CSS}</style>
-      <Header state={state} onShowStats={() => setShowStats(true)} isMobile={isMobile} />
+      <Header
+        state={state}
+        onShowStats={() => setShowStats(true)}
+        isMobile={isMobile}
+        onSwitchDistrict={(district) => dispatch({ type: 'START_GAME', tier: state.tier, district, mode: state.mode, timedMode: state.timedMode, timeLimit: state.timeLimit, highYieldOnly: state.highYieldOnly })}
+        onSwitchMode={(mode) => dispatch({ type: 'START_GAME', tier: state.tier, district: state.district, mode, timedMode: state.timedMode, timeLimit: state.timeLimit, highYieldOnly: state.highYieldOnly })}
+      />
 
       {/* Stats overlay — replaces current screen content */}
       {showStats ? (
