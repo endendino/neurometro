@@ -20,7 +20,7 @@ If you don't have GitHub CLI:
 - Go to https://github.com/new
 - Name it `neurometro` (private or public — your call)
 - Don't add a README/license (the repo is already populated)
-- Copy the HTTPS URL (e.g. `https://github.com/yourusername/neurometro.git`)
+- Copy the HTTPS URL (e.g. `https://github.com/endendino/neurometro.git`)
 
 If you have GitHub CLI (`gh`):
 ```bash
@@ -30,7 +30,7 @@ gh repo create neurometro --public --source=. --remote=origin --push
 
 ### 3. Add the remote and push
 ```bash
-git remote add origin https://github.com/yourusername/neurometro.git
+git remote add origin https://github.com/endendino/neurometro.git
 git push -u origin main
 ```
 
